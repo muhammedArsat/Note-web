@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import "tailwindcss";
+
+
+@theme{
+    --font-body:"Poppins","Sans serif"
+}
+
+@layer base {
+  h1 {
+    @apply text-[32px] md:text-[50px] leading-[68.5px] font-medium tracking-tight font-body bg-blue-400;
+  }
+ 
+  p {
+    @apply text-[16px] md:text-[18px]  tracking-wide font-body;
+  }
+  li {
+    @apply text-[12px] md:text-[16px] font-body;
+  }
+}
