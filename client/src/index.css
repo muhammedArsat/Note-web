@@ -1,20 +1,46 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 @import "tailwindcss";
 
+body{
+  background-color: #121212;
+  color: white;
+  font-family: "Poppins",sans-serif;
+}
 
 @theme{
     --font-body:"Poppins","Sans serif"
 }
 
+
+
 @layer base {
   h1 {
-    @apply text-[32px] md:text-[50px] leading-[68.5px] font-medium tracking-tight font-body bg-blue-400;
+    @apply text-[32px] md:text-[50px] leading-[68.5px] font-medium tracking-tight font-body ;
+  }
+  h2{
+    @apply text-[20px] md:text-[32px] font-normal tracking-wide font-body
+  }
+  h3{
+    @apply text-[20px] md:text-[28px] font-normal tracking-wide font-body
+  }
+    h4{
+    @apply text-[20px] md:text-[20px] font-normal tracking-wide font-body
   }
  
   p {
-    @apply text-[16px] md:text-[18px]  tracking-wide font-body;
+    @apply text-[16px] md:text-[18px]  tracking-wide font-body text-gray-400;
   }
   li {
     @apply text-[12px] md:text-[16px] font-body;
+  }
+}
+
+
+@layer components{
+  .input-base{
+    @apply border border-slate-500/50 py-3 px-10 rounded-lg outline-none bg-black/10 accent-black/10
+  }
+  .button-base{
+    @apply bg-blue-400 w-full py-3 rounded-lg cursor-pointer hover:bg-blue-400/90 active:bg-blue-300/100 transition-colors duration-300
   }
 }

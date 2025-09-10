@@ -1,11 +1,7 @@
-import React from 'react'
-
+import React from "react";
+import RoutePaths from "./routes/RoutePaths";
 const App = () => {
-  return (
-    <div>
-    <h1>Note-app</h1>
-    </div>
-  )
-}
+  return <RoutePaths />;
+};
 
-export default App
+export default App;
